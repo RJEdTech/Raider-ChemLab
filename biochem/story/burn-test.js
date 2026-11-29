@@ -1,0 +1,21 @@
+/* Test yourself questions for "Why do your muscles burn?". Steps are 1-based story steps. */
+TestYourself.mount({lab:'BiochemLab',id:'burn',title:'Raider BiochemLab · Why do your muscles burn?',el:'#ty',scrollTo:'#story',go:i=>window.Story.go(i),
+ questions:[
+ {q:'About how many ATP does aerobic respiration make per glucose, compared with 2 for glycolysis? How many times more?',answer:15,tol:0,unit:'times',
+  hint:'About 30 ÷ 2.',step:2,stepName:'two engines',
+  why:'≈30 ÷ 2 = 15 times more ATP per glucose, but aerobic respiration is slower.'},
+ {q:'Why does a sprint switch on fast glycolysis?',choices:['ATP is needed faster than aerobic respiration can make it','Glycolysis makes more ATP per glucose','The lungs stop working','Glycolysis needs more oxygen'],answer:0,
+  hint:'Step 2: push effort above the ceiling.',step:2,stepName:'two engines',
+  why:'Glycolysis is less efficient but faster, so it fills the gap when demand outruns the aerobic system.'},
+ {q:'What actually causes the burn?',choices:['H⁺ ions lowering the pH','Lactate crystals','Running out of all oxygen','Torn muscle fibers'],answer:0,
+  hint:'Step 3: watch the pH meter.',step:3,stepName:'the acid',
+  why:'“Lactic acid” splits into lactate and H⁺. The H⁺ (the acid part) lowers pH and irritates the muscle.'},
+ {q:'Going from pH 7.0 to pH 6.0 multiplies the H⁺ concentration by how much?',answer:10,tol:0,unit:'times',
+  hint:'pH is a log scale: each unit is a factor of 10.',step:3,stepName:'the acid',
+  why:'pH = −log[H⁺], so one pH unit lower means 10 times more H⁺.'},
+ {q:'Where does lactate go after it leaves the muscle?',choices:['Heart, brain and other muscles burn it; the liver makes glucose from it','It is stored as crystals in the muscle','It is breathed out','It causes next-day soreness'],answer:0,
+  hint:'Step 4.',step:4,stepName:'lactate',
+  why:'George Brooks’ lactate shuttle: lactate is a fuel moved around the body, not a waste product.'},
+ {q:'Is next-day soreness caused by lactic acid?',choices:['No: lactate is cleared within about an hour; soreness is small muscle damage','Yes: lactic acid stays in muscles for days','Yes, but only in untrained athletes','No: it is caused by low blood sugar'],answer:0,
+  hint:'Step 5: look at the right panel.',step:5,stepName:'recovery',
+  why:'Lactate returns to normal within about an hour. Delayed soreness comes from tiny muscle-fiber damage the body repairs.'}]});

@@ -1,0 +1,21 @@
+/* Test yourself questions for "How did mRNA vaccines get made?". Steps are 1-based story steps. */
+TestYourself.mount({lab:'BiochemLab',id:'mrna',title:'Raider BiochemLab · How did mRNA vaccines get made?',el:'#ty',scrollTo:'#story',go:i=>window.Story.go(i),
+ questions:[
+ {q:'How many mRNA letters make one codon?',answer:3,tol:0,unit:'letters',
+  hint:'Step 2: count the letters under each tick.',step:2,stepName:'the recipe',
+  why:'A ribosome reads mRNA three letters (one codon) at a time; each codon adds one amino acid.'},
+ {q:'Six codons code for how many amino acids?',answer:6,tol:0,unit:'amino acids',
+  hint:'One codon, one amino acid.',step:2,stepName:'the recipe',
+  why:'Each codon matches one amino acid, so 6 codons build a chain of 6.'},
+ {q:'Where does vaccine mRNA NOT go?',choices:['Into the nucleus, where your DNA is','Into the cytoplasm','To the ribosomes','Into a muscle cell'],answer:0,
+  hint:'Step 2: look at the nucleus label.',step:2,stepName:'the recipe',
+  why:'mRNA is read by ribosomes in the cytoplasm and then broken down. It never enters the nucleus.'},
+ {q:'Why did early lab-made mRNA fail?',choices:['Immune sensors treated it as an invader, causing inflammation and little protein','It was too heavy to enter cells','Ribosomes cannot read lab-made letters','It changed the patient’s DNA'],answer:0,
+  hint:'Step 3 with normal U.',step:3,stepName:'the alarm',
+  why:'RNA sensors in immune cells flagged unmodified lab-made mRNA. Karikó and Weissman’s fix was a modified base.'},
+ {q:'What did Karikó and Weissman swap into the mRNA?',choices:['Pseudouridine (Ψ) in place of uridine (U)','Thymine in place of adenine','Extra copies of the gene','A weakened virus'],answer:0,
+  hint:'Step 3: the second option of the toggle.',step:3,stepName:'the alarm',
+  why:'Pseudouridine is the same base with its atoms rearranged. Our own RNA contains it, so sensors stay quiet and cells make more protein.'},
+ {q:'The 2005 paper and the 2023 Nobel Prize: how many years apart?',answer:18,tol:0,unit:'years',
+  hint:'2023 − 2005.',step:5,stepName:'who did it',
+  why:'2023 − 2005 = 18 years from the key discovery to the prize.'}]});

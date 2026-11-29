@@ -1,0 +1,21 @@
+/* Test yourself questions for "How does penicillin kill bacteria?". Steps are 1-based story steps. */
+TestYourself.mount({lab:'BiochemLab',id:'penicillin',title:'Raider BiochemLab · How does penicillin kill bacteria?',el:'#ty',scrollTo:'#story',go:i=>window.Story.go(i),
+ questions:[
+ {q:'Why doesn’t penicillin harm your own cells?',choices:['Human cells have no cell wall for it to stop','Human cells are too big','It only works in the stomach','Your white blood cells destroy it first'],answer:0,
+  hint:'Step 1: compare the two kinds of cell.',step:1,stepName:'the question',
+  why:'Penicillin blocks the enzyme that builds the bacterial wall. Your cells have no wall, so there is nothing for it to jam.'},
+ {q:'What holds the sugar chains of the bacterial wall together?',choices:['Cross-links made by an enzyme (transpeptidase)','Hydrogen bonds only','Fat molecules','DNA'],answer:0,
+  hint:'Step 2: the gold lines.',step:2,stepName:'the wall',
+  why:'Short peptide cross-links tie the sugar chains into a mesh; transpeptidase enzymes make each new one.'},
+ {q:'How many atoms are in penicillin’s β-lactam ring?',answer:4,tol:0,unit:'atoms',
+  hint:'Step 3: the square ring.',step:3,stepName:'the jam',
+  why:'The β-lactam is a strained four-membered ring. It looks like the enzyme’s normal target and bonds to the enzyme.'},
+ {q:'Without new cross-links, what finally bursts the bacterium?',choices:['Water rushing in by osmosis','Penicillin explodes','The bacterium runs out of DNA','Heat from the enzyme'],answer:0,
+  hint:'Step 3: watch the droplets.',step:3,stepName:'the jam',
+  why:'The wall weakens as the cell grows. Water moves in by osmosis and the cell swells until it bursts.'},
+ {q:'A culture starts with 4 resistant bacteria out of 200. What percent is that?',answer:2,tol:0,unit:'%',
+  hint:'4 ÷ 200 × 100.',step:4,stepName:'resistance',
+  why:'4 ÷ 200 = 0.02 = 2%. After a few doses, nearly all survivors are resistant: selection, not creation.'},
+ {q:'What does clavulanic acid do?',choices:['Blocks β-lactamase so the penicillin-type drug survives','Kills viruses','Builds the bacterial wall','Makes bacteria grow faster'],answer:0,
+  hint:'Step 5.',step:5,stepName:'who did it',
+  why:'Resistant bacteria cut the β-lactam ring with β-lactamase. Clavulanic acid jams that enzyme, so amoxicillin works again.'}]});

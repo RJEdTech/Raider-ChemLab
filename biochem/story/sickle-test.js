@@ -1,0 +1,21 @@
+/* Test yourself questions for "One letter, one disease, one cure". Steps are 1-based story steps. */
+TestYourself.mount({lab:'BiochemLab',id:'sickle',title:'Raider BiochemLab · One letter, one disease, one cure',el:'#ty',scrollTo:'#story',go:i=>window.Story.go(i),
+ questions:[
+ {q:'How many DNA letters make one codon?',answer:3,tol:0,unit:'letters',
+  hint:'Look at the boxes in step 2.',step:2,stepName:'one letter',
+  why:'DNA is read three letters at a time; each codon picks one amino acid.'},
+ {q:'Why does changing glutamic acid to valine make hemoglobin stick to itself?',choices:['Valine is oily (water-avoiding), so it makes a sticky patch that fits a neighbor','Valine is much heavier','Valine carries a strong charge that attracts iron','Valine breaks the hemoglobin apart'],answer:0,
+  hint:'Step 2: compare the labels under Glu and Val.',step:2,stepName:'one letter',
+  why:'Glutamic acid is charged and water-loving; valine is hydrophobic. Oily patches stick to other oily spots, which is the start of the fibers.'},
+ {q:'When do HbS molecules stack into fibers?',choices:['When they have given up their oxygen','When they carry the most oxygen','Only when frozen','Only in the lungs'],answer:0,
+  hint:'Step 3: what did you lower?',step:3,stepName:'sticking',
+  why:'Deoxygenated HbS changes shape so the oily patch fits a pocket on the next molecule. That happens in tissues, after oxygen is dropped off.'},
+ {q:'Two parents both have sickle cell trait (AS). What is the chance a child has sickle cell disease (SS)?',answer:25,tol:0,unit:'%',
+  hint:'Fill in the 2 × 2 Punnett square.',step:4,stepName:'inheritance',
+  why:'Of the four equally likely combinations (AA, AS, SA, SS), one is SS: 1 in 4 = 25%.'},
+ {q:'In the Casgevy trial, 29 of 31 patients had no severe pain crises for at least a year. What percent is that? (one decimal)',answer:93.5,tol:.1,unit:'%',
+  hint:'29 ÷ 31 × 100.',step:5,stepName:'the cure',
+  why:'29 ÷ 31 = 0.935 → 93.5%.'},
+ {q:'What does Casgevy actually change?',choices:['It turns down BCL11A so blood stem cells make fetal hemoglobin again','It fixes the GAG→GTG letter in every cell of the body','It adds more iron to hemoglobin','It replaces the patient’s blood with donor blood'],answer:0,
+  hint:'Step 5, treatment step 2.',step:5,stepName:'the cure',
+  why:'CRISPR edits the BCL11A switch in the patient’s own stem cells. Fetal hemoglobin returns and keeps HbS from forming fibers.'}]});

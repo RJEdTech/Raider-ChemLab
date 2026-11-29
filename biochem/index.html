@@ -19,6 +19,8 @@
 .bq small{display:block;margin-top:8px;font-size:14px;color:var(--muted)}
 .fits{border-collapse:collapse;width:100%;margin:6px 0 20px;font-size:15px}
 .fits th,.fits td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.fits td,.fits td *{white-space:normal}
+@media (max-width:600px){.fits,.fits tbody,.fits tr,.fits td{display:block;width:auto}.fits thead{display:none}.fits tr{padding:8px 0;border-bottom:1px solid var(--line)}.fits td{border:0;padding:2px 4px}.fits td:first-child{font-weight:700}}
 .fits th{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 </style>
 </head>
@@ -42,18 +44,32 @@
     </div>
     <h3 style="margin:10px 0 4px">Start with a question</h3>
     <div class="bq-grid">
+      <a class="bq" href="story/bridge.html"><b>Why does Chem class matter in Bio class?</b><span>Four Chem ideas that run every cell: hydrogen bonds unzip DNA, pH tunes enzymes, electrons step down to make ATP, and energy pays for the hard reactions.</span><small>About 15 minutes · H-bonds, pH, redox, ΔG · start here</small></a>
       <a class="bq" href="story/lead-enzyme.html"><b>Why does lead jam an enzyme?</b><span>Lead steals zinc’s seat in ALAD, step 2 of the heme assembly line. See the jam, the pale blood cells, and how a chelator pulls the lead back out.</span><small>About 15 minutes · enzymes, cofactors, inhibition, chelation</small></a>
+      <a class="bq" href="story/caffeine.html"><b>Why does coffee wake you up?</b><span>Caffeine is a look-alike that blocks adenosine’s “I’m tired” receptor. Track a dose through the day, the crash, and why the cup stops working.</span><small>About 12 minutes · receptors, competitive binding, half-life</small></a>
+      <a class="bq" href="story/co.html"><b>Why is carbon monoxide so dangerous?</b><span>Hemoglobin grabs CO over 200 times more tightly than oxygen, and the leftover oxygen gets stuck too. Slide the ppm and see why an alarm saves lives.</span><small>About 12 minutes · binding, equilibrium, hemoglobin</small></a>
+      <a class="bq" href="story/sickle.html"><b>One letter, one disease, one cure</b><span>One DNA letter swaps one amino acid, and hemoglobin stacks into fibers. Follow it through a Punnett square, malaria, and the 2023 CRISPR cure.</span><small>About 15 minutes · mutation, protein shape, inheritance, CRISPR</small></a>
+      <a class="bq" href="story/mrna.html"><b>How did mRNA vaccines get made?</b><span>DNA to mRNA to protein, and the small chemical change (pseudouridine) that won Karikó and Weissman the 2023 Nobel Prize.</span><small>About 12 minutes · gene expression, immune system, Nobel 2023</small></a>
+      <a class="bq" href="story/penicillin.html"><b>How does penicillin kill bacteria?</b><span>Penicillin jams the enzyme that builds the bacterial wall, so water bursts the cell. Then watch natural selection make resistance, and the fix.</span><small>About 15 minutes · enzyme inhibition, osmosis, natural selection</small></a>
+      <a class="bq" href="story/burn.html"><b>Why do your muscles burn?</b><span>Not lactic acid: H⁺. Push a 400 m sprint past the aerobic ceiling, watch the pH drop, and follow lactate as fuel to the heart and brain.</span><small>About 12 minutes · ATP, glycolysis, pH and buffers, lactate shuttle</small></a>
     </div>
-    <h3 style="margin:10px 0 4px">Where it fits</h3>
+    <h3 style="margin:10px 0 4px">Course paths</h3>
+    <p style="margin:0 0 6px;font-size:15px;color:var(--muted)">Pick your class. Each path lists the stories in a good order, with the idea each one builds.</p>
     <table class="fits">
-      <thead><tr><th>Course</th><th>Story</th><th>Ideas it builds on</th></tr></thead>
+      <thead><tr><th>Course</th><th>Unit or topic</th><th>Stories</th></tr></thead>
       <tbody>
-        <tr><td>AP Biology</td><td>Why does lead jam an enzyme?</td><td>Unit 3, Cellular Energetics: enzyme structure, cofactors, competitive and noncompetitive inhibition</td></tr>
-        <tr><td>Biology / Honors Biology</td><td>Why does lead jam an enzyme?</td><td>Enzymes and active sites; what proteins do</td></tr>
-        <tr><td>Honors / AP Chemistry</td><td>Why does lead jam an enzyme?</td><td>Ions and charge, ionic size, metals bonding to sulfur, rates of reaction</td></tr>
-        <tr><td>Anatomy &amp; Physiology</td><td>Why does lead jam an enzyme?</td><td>Blood: hemoglobin, heme and anemia</td></tr>
+        <tr><td>AP Biology</td><td>Unit 1 · Chemistry of Life</td><td><a href="story/bridge.html">Why does Chem class matter in Bio class?</a> <small style="color:var(--muted)">(hydrogen bonds, pH)</small> → <a href="story/sickle.html">One letter, one disease, one cure</a> <small style="color:var(--muted)">(protein structure from amino acid properties)</small></td></tr>
+        <tr><td>AP Biology</td><td>Unit 3 · Cellular Energetics</td><td><a href="story/lead-enzyme.html">Why does lead jam an enzyme?</a> <small style="color:var(--muted)">(enzymes, cofactors, inhibition)</small> → <a href="story/burn.html">Why do your muscles burn?</a> <small style="color:var(--muted)">(glycolysis vs aerobic respiration)</small> → <a href="story/bridge.html">Why does Chem class matter in Bio class?</a> <small style="color:var(--muted)">(redox, electron transport, coupled reactions)</small></td></tr>
+        <tr><td>AP Biology</td><td>Unit 4 · Cell Communication</td><td><a href="story/caffeine.html">Why does coffee wake you up?</a> <small style="color:var(--muted)">(ligands, receptors, competitive binding)</small></td></tr>
+        <tr><td>AP Biology</td><td>Unit 6 · Gene Expression</td><td><a href="story/sickle.html">One letter, one disease, one cure</a> <small style="color:var(--muted)">(mutation, codons, gene editing)</small> → <a href="story/mrna.html">How did mRNA vaccines get made?</a> <small style="color:var(--muted)">(transcription, translation)</small></td></tr>
+        <tr><td>AP Biology</td><td>Unit 7 · Natural Selection</td><td><a href="story/penicillin.html">How does penicillin kill bacteria?</a> <small style="color:var(--muted)">(antibiotic resistance)</small> → <a href="story/sickle.html">One letter, one disease, one cure</a> <small style="color:var(--muted)">(sickle trait and malaria)</small></td></tr>
+        <tr><td>Honors / AP Chemistry</td><td>Bonding, acids and bases, thermodynamics</td><td><a href="story/bridge.html">Why does Chem class matter in Bio class?</a> <small style="color:var(--muted)">(H-bonds, pH, redox, ΔG)</small> → <a href="story/burn.html">Why do your muscles burn?</a> <small style="color:var(--muted)">(acids and buffers)</small></td></tr>
+        <tr><td>Honors / AP Chemistry</td><td>Equilibrium and kinetics</td><td><a href="story/co.html">Why is carbon monoxide so dangerous?</a> <small style="color:var(--muted)">(binding equilibrium, half-life)</small> → <a href="story/lead-enzyme.html">Why does lead jam an enzyme?</a> <small style="color:var(--muted)">(ionic size, rates)</small> → <a href="story/caffeine.html">Why does coffee wake you up?</a> <small style="color:var(--muted)">(exponential decay)</small></td></tr>
+        <tr><td>Anatomy &amp; Physiology</td><td>Blood, muscle, nervous system</td><td><a href="story/co.html">Why is carbon monoxide so dangerous?</a> <small style="color:var(--muted)">(oxygen transport)</small> → <a href="story/sickle.html">One letter, one disease, one cure</a> <small style="color:var(--muted)">(red blood cells)</small> → <a href="story/lead-enzyme.html">Why does lead jam an enzyme?</a> <small style="color:var(--muted)">(heme and anemia)</small> → <a href="story/burn.html">Why do your muscles burn?</a> <small style="color:var(--muted)">(muscle energy)</small> → <a href="story/caffeine.html">Why does coffee wake you up?</a> <small style="color:var(--muted)">(adenosine and sleep)</small></td></tr>
+        <tr><td>Health / Sports Medicine</td><td>Choices with chemistry behind them</td><td><a href="story/caffeine.html">Why does coffee wake you up?</a> <small style="color:var(--muted)">(sleep and energy drinks)</small> → <a href="story/co.html">Why is carbon monoxide so dangerous?</a> <small style="color:var(--muted)">(home safety)</small> → <a href="story/burn.html">Why do your muscles burn?</a> <small style="color:var(--muted)">(training and recovery)</small> → <a href="story/penicillin.html">How does penicillin kill bacteria?</a> <small style="color:var(--muted)">(using antibiotics well)</small></td></tr>
       </tbody>
     </table>
+    <p style="margin:0 0 20px;font-size:14px;color:var(--muted)">Each story’s “About this model” box says what is real and what is simplified.</p>
     <h3 style="margin:10px 0 4px">The same story in other labs</h3>
     <p style="margin:0 0 20px;font-size:16px">Lead started in the news: the Army’s detonation of nearly 5 tons of lead azide in Iowa (Nov 2026). <a href="https://rjedtech.github.io/Raider-ChemLab/story/lead.html">Raider ChemLab: Can you blow up lead?</a> follows the atoms. <a href="https://rjedtech.github.io/Raider-AnatomyLab/story/lead.html">Raider AnatomyLab: How does lead get into a kid’s bones?</a> follows the lead through a body.</p>
   </section>

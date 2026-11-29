@@ -1,0 +1,21 @@
+/* Test yourself questions for "Why does Chem class matter in Bio class?" Steps are 1-based story steps. */
+TestYourself.mount({lab:'BiochemLab',id:'bridge',title:'Raider BiochemLab · Why does Chem class matter in Bio class?',el:'#ty',scrollTo:'#story',go:i=>window.Story.go(i),
+ questions:[
+ {q:'A DNA piece has 10 A-T pairs and 10 G-C pairs. How many hydrogen bonds hold its two strands together?',answer:50,tol:0,unit:'H-bonds',
+  hint:'A-T pairs have 2 hydrogen bonds; G-C pairs have 3.',step:2,stepName:'hydrogen bonds',
+  why:'10 × 2 + 10 × 3 = 20 + 30 = 50.'},
+ {q:'Which DNA would need the most heat to separate?',choices:['One rich in G-C pairs','One rich in A-T pairs','They all separate at the same temperature','DNA cannot be separated by heat'],answer:0,
+  hint:'Which pair has more hydrogen bonds?',step:2,stepName:'hydrogen bonds',
+  why:'G-C pairs share 3 hydrogen bonds, A-T only 2, so G-C-rich DNA holds together until a higher temperature.'},
+ {q:'Pepsin digests protein in the stomach (pH about 2). Food moves to the small intestine (pH about 8). What happens to pepsin there?',choices:['It slows to almost nothing, because its pocket’s charges and shape change','It speeds up','It turns into trypsin','pH has no effect on enzymes'],answer:0,
+  hint:'Slide pH to 8 in step 3 and watch the red curve.',step:3,stepName:'pH',
+  why:'Fewer H⁺ ions change which groups in pepsin’s pocket are charged, so its shape no longer fits proteins well. Trypsin takes over there.'},
+ {q:'In the electron transport chain, what is the last stop for the electrons?',choices:['Oxygen, which becomes water','Glucose','ATP','Carbon dioxide'],answer:0,
+  hint:'Look at the bottom step in step 4.',step:4,stepName:'redox',
+  why:'O₂ is the final electron acceptor: it is reduced to H₂O. Without it, electrons back up and ATP production stops.'},
+ {q:'Glucose + phosphate → glucose-6-phosphate has ΔG = +13.8 kJ/mol. ATP → ADP + phosphate has ΔG = −30.5 kJ/mol. What is ΔG when they are coupled?',answer:-16.7,tol:.2,unit:'kJ/mol',
+  hint:'Add the two ΔG values.',step:5,stepName:'energy',
+  why:'+13.8 + (−30.5) = −16.7 kJ/mol. Negative: the coupled reaction runs downhill.'},
+ {q:'What does an enzyme change about a reaction?',choices:['It lowers the activation energy, so the reaction goes faster','It changes ΔG from uphill to downhill','It is used up in the reaction','It makes the products have more energy'],answer:0,
+  hint:'In step 5, what did adding hexokinase change, and what stayed the same?',step:5,stepName:'energy',
+  why:'Catalysts lower the activation-energy hill; the starting and ending energies (ΔG) stay the same. That is the same rule as in Chem class.'}]});
