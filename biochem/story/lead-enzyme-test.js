@@ -1,0 +1,21 @@
+/* Test yourself questions for "Why does lead jam an enzyme?" Steps are 1-based story steps. */
+TestYourself.mount({lab:'BiochemLab',id:'lead-enzyme',title:'Raider BiochemLab · Why does lead jam an enzyme?',el:'#ty',scrollTo:'#story',go:i=>window.Story.go(i),
+ questions:[
+ {q:'A factory line has 8 steps. Step 2 stops working. What happens?',choices:['Nothing comes out the end, and parts pile up before step 2','Only step 2’s product is missing; the rest is normal','Step 3 takes over step 2’s job','The line speeds up to make up for it'],answer:0,
+  hint:'Watch the heme line in step 2 with lead added.',step:2,stepName:'the assembly line',
+  why:'Each step needs the product of the one before. A block at step 2 starves every later step, and the starting material (ALA) piles up.'},
+ {q:'In ALAD’s active site, what holds the zinc ion in place?',choices:['Three sulfur atoms from cysteine','The two ALA molecules','A molecule of heme','Iron atoms'],answer:0,
+  hint:'Look at the bottom of the pocket in step 3.',step:3,stepName:'how the enzyme works',
+  why:'Three cysteine sulfurs grip the zinc. That sulfur grip is exactly what lead exploits.'},
+ {q:'After an enzyme makes one PBG, what happens to the enzyme?',choices:['It is unchanged and makes another, again and again','It is used up and must be rebuilt','It turns into PBG','It joins the heme'],answer:0,
+  hint:'Count PBG made in step 3.',step:3,stepName:'how the enzyme works',
+  why:'Enzymes are catalysts: they speed a reaction and come out unchanged, ready for the next pair of substrate molecules.'},
+ {q:'Why does lead stop ALAD from working?',choices:['It takes zinc’s place on the sulfurs, and its size and lone pair block the substrates','It cuts the enzyme into pieces','It turns ALA into lead','It speeds the enzyme up until it wears out'],answer:0,
+  hint:'In step 4, what happened to the zinc, and what bulged into the pocket?',step:4,stepName:'lead steals zinc’s seat',
+  why:'Lead binds the sulfurs more tightly than zinc and pushes it out. Bigger, with a lone pair, it leaves no room for ALA: the enzyme is inhibited.'},
+ {q:'A blood test shows high zinc protoporphyrin (ZPP). What does it suggest?',choices:['The last heme step is blocked, so the ring took zinc instead of iron; lead is a likely cause','The child eats too much zinc','The heme line is working faster than normal','The child needs less iron'],answer:0,
+  hint:'In step 5, what metal sat in the ring at high lead?',step:5,stepName:'one jammed enzyme',
+  why:'Lead also blocks ferrochelatase, the step that puts iron into the ring. The ring picks up zinc instead, so ZPP rises.'},
+ {q:'In the model, jammed share = lead ÷ (lead + 3). At a lead level of 6, what percent of ALAD still works?',answer:33.3,tol:1.5,unit:'%',
+  hint:v=>Math.abs(v-66.7)<2?'That is the jammed share. The question asks what still works.':'Jammed = 6 ÷ 9. Working = 1 − jammed.',step:5,stepName:'one jammed enzyme',
+  why:'6 ÷ (6 + 3) = 0.667 jammed, so 1 − 0.667 = 0.333: about 33% of the enzyme still works.'}]});

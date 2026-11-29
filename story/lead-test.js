@@ -1,0 +1,21 @@
+/* Test yourself questions for "Can you blow up lead?" (lead azide story). Steps are 1-based story steps. */
+TestYourself.mount({lab:'ChemLab',id:'lead',title:'Raider ChemLab · Can you blow up lead?',el:'#ty',scrollTo:'#story',go:i=>window.Story.go(i),
+ questions:[
+ {q:'Pb(N₃)₂ → Pb + ? N₂. How many N₂ molecules come from one formula unit of lead azide?',answer:3,tol:0,unit:'N₂',
+  hint:'Count the nitrogen atoms on the left: 2 azide ions × 3 N each.',step:2,stepName:'what the blast does to the atoms',
+  why:'There are 6 nitrogen atoms on the left. Each N₂ holds 2, so 6 ÷ 2 = 3 N₂. Atoms are rearranged, never destroyed.'},
+ {q:'A chemistry teacher burns a 1 g piece of magnesium ribbon in air. Afterward, which is true?',choices:['Every magnesium atom is still there, now joined to oxygen','The magnesium atoms were destroyed by the flame','Half of the magnesium turned into energy','The magnesium turned into a different element'],answer:0,
+  hint:'Is burning a chemical reaction or a nuclear one? What can a chemical reaction do to atoms?',step:2,stepName:'what the blast does to the atoms',
+  why:'Like the lead in lead azide, magnesium is an element. Burning only joins it to oxygen (MgO). No chemical reaction, fire or explosion makes atoms disappear.'},
+ {q:'Lead is what percent of lead azide by mass? (Pb = 207.2, N = 14.0)',answer:71.1,tol:.6,unit:'%',
+  hint:v=>Math.abs(v-28.9)<1?'That is the nitrogen part. The question asks for lead.':'207.2 ÷ (207.2 + 6 × 14.0), then × 100.',step:3,stepName:'how much of it is lead',
+  why:'207.2 ÷ 291.2 = 0.711, so 71.1% of the mass is lead.'},
+ {q:'A storage room holds 2,000 lb of lead azide. About how many pounds of lead are in it?',answer:1423,tol:20,unit:'lb',
+  hint:v=>Math.abs(v-578)<20?'That is the nitrogen. Use the lead fraction, 0.711.':'2,000 × 0.711.',step:3,stepName:'how much of it is lead',
+  why:'2,000 × 0.711 ≈ 1,420 lb of lead. Whatever happens to the azide, that lead stays lead.'},
+ {q:'Why does a tiny lead smoke particle land much farther away than a coarse grain?',choices:['It falls much more slowly, so the wind carries it longer','It is lighter, so the wind pushes it faster than the wind itself','Small particles bounce farther when they land','It is made of a lighter kind of lead'],answer:0,
+  hint:'In step 4, compare the “time to land” for 50 µm and 2 µm.',step:4,stepName:'where does the lead dust land',
+  why:'Air drag matters far more for small grains: fall speed goes with size squared. A slow fall means hours in the wind, so it lands far away and spread thin.'},
+ {q:'Lead dust has settled on a porch railing. What is the best way to clean it?',choices:['Wipe it with a wet, soapy cloth and throw the cloth away','Sweep it off with a dry broom','Blow it off with a leaf blower','Leave it; rain will wash it all away by tomorrow'],answer:0,
+  hint:'In step 5, what did the dry broom do to the dust?',step:5,stepName:'the day after',
+  why:'Water makes the tiny grains stick together and to the cloth, so they leave. Dry sweeping or blowing throws them back into the air, where they land again or get breathed in.'}]});
