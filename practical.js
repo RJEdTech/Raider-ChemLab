@@ -42,7 +42,7 @@ measure: {
   uses: [
     'Bathroom scale: if it reads 1 kg heavy every morning, it is precise but not accurate. Your day-to-day change is still right, because the same bias is in every reading.',
     'Car speedometer: bigger aftermarket tires make it read low at every speed, a systematic error. Driving the same road again will not reveal it; checking against a phone’s GPS will.',
-    'Free throws: shots that all clank off the same spot on the back rim are precise but not accurate. The shooter needs to change aim, not consistency.'
+    'Free throws: shots that all clank off the same spot on the back rim are precise but not accurate. The player needs to change aim, not consistency.'
   ],
   takeaway: 'Precise means your readings agree with each other. Accurate means they agree with the true value. Repeating a measurement shrinks random scatter but never removes a steady bias; to catch bias, check the instrument against something you know.',
   lede: 'Read lab instruments the way a scientist does: every digit you are sure of, plus one careful estimate. Then weigh a known mass ten times and see whether your balance is accurate, precise, or both.',
@@ -204,7 +204,7 @@ nuclear: {
     'Dental X-rays: X-rays are high-energy light, like gamma rays, so the apron you wear has lead in it to absorb stray rays.'
   ],
   takeaway: 'Alpha is stopped by paper or skin, beta by a few millimeters of metal, and gamma only partly by thick lead or concrete. Outside your body alpha is the least dangerous; breathed or swallowed, it is the most.',
-  lede: 'Some atoms have a nucleus that is unstable, so it changes itself by shooting out radiation. See what comes out, what the atom turns into, and what it takes to stop each kind.',
+  lede: 'Some atoms have a nucleus that is unstable, so it changes itself by giving off radiation. See what comes out, what the atom turns into, and what it takes to stop each kind.',
   tour: [
     'Carbon-14 has 6 protons (red) and 8 neutrons (gray). That is too many neutrons for 6 protons, so the nucleus is unstable, which is what radioactive means. Your body holds a little carbon-14 from food.',
     'Beta decay: a neutron turns into a proton and an electron. The electron shoots out as a beta particle. The nucleus now has 7 protons, so it has become nitrogen-14, the same nitrogen that makes up most of the air.',
