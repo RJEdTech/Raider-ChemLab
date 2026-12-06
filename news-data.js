@@ -8,6 +8,62 @@
    name agencies and programs, never parties; no em dashes. */
 window.RAIDER_NEWS = [
  {
+  "id": "eu-evs-outsell-petrol-12-months-2026",
+  "week": "2026-12-06",
+  "date": "2026-12-01",
+  "title": "Battery-electric cars outsold petrol cars in the EU over a full year for the first time",
+  "summary": "Data compiled by the energy think tank Ember shows fully electric cars made up 23% of new car registrations in the European Union in the 12 months through October 2026, just ahead of petrol cars at 22%.",
+  "numbers": [
+   "In the 12 months through October 2026, EU registrations were 2.6 million battery-electric cars vs 2.5 million petrol cars, a 23% share vs 22% (<a href=\"https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/\" target=\"_blank\" rel=\"noopener\">Electrek, reporting Ember data, Dec 1, 2026</a>).",
+   "Battery-electric registrations rose 49% compared with the previous 12 months, while petrol registrations fell 20% (<a href=\"https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/\" target=\"_blank\" rel=\"noopener\">Electrek, reporting Ember data, Dec 1, 2026</a>).",
+   "Battery-electric cars outsold petrol every month from June through October; they were 29.6% of registrations in October, just under September's record 29.7% (<a href=\"https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/\" target=\"_blank\" rel=\"noopener\">Electrek, reporting Ember data, Dec 1, 2026</a>).",
+   "Electric cars outsold petrol in 12 of the 27 EU countries; a year earlier only Denmark, the Netherlands and Sweden did. Germany and France made up 61% of the increase (<a href=\"https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/\" target=\"_blank\" rel=\"noopener\">Electrek, reporting Ember data, Dec 1, 2026</a>).",
+   "Petrol still leads in some countries: Italy 19% petrol vs 8% electric, Spain 21% vs 11%, Poland 29% vs 6% (<a href=\"https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/\" target=\"_blank\" rel=\"noopener\">Electrek, reporting Ember data, Dec 1, 2026</a>).",
+   "Ember estimates electric cars on EU roads displaced $3.1 billion of crude oil demand from March through August 2026 (<a href=\"https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/\" target=\"_blank\" rel=\"noopener\">Electrek, reporting Ember data, Dec 1, 2026</a>)."
+  ],
+  "concept": {
+   "title": "Combustion stoichiometry: from liters of fuel to kilograms of CO<sub>2</sub>",
+   "html": "Petrol is a mix of hydrocarbons; chemists often model it as octane, C<sub>8</sub>H<sub>18</sub>. Burning it: 2 C<sub>8</sub>H<sub>18</sub> + 25 O<sub>2</sub> &rarr; 16 CO<sub>2</sub> + 18 H<sub>2</sub>O. Every carbon atom leaves as CO<sub>2</sub>, and each one picks up two oxygen atoms from the air, so the CO<sub>2</sub> weighs <b>more</b> than the fuel burned. The path is: liters &rarr; grams (density) &rarr; moles (molar mass 114.22 g/mol) &rarr; moles of CO<sub>2</sub> (mole ratio 8 : 1) &rarr; grams of CO<sub>2</sub> (44.01 g/mol). A battery-electric car has no tailpipe, so the CO<sub>2</sub> moves to wherever its electricity is made."
+  },
+  "hook": {
+   "prompt": "Parts (a) and (b) use the Ember figures. Part (c) is a made-up car: it burns 600 L of petrol a year; treat petrol as octane with density 0.74 kg/L.",
+   "parts": [
+    {
+     "label": "(a) 2.6 million electric registrations is 49% more than the previous 12 months. How many were there then? Answer in millions, two decimals.",
+     "answer": 1.74,
+     "tol": 0.01,
+     "unit": "million"
+    },
+    {
+     "label": "(b) 2.5 million petrol registrations is 20% fewer than the previous 12 months. How many were there then? Answer in millions.",
+     "answer": 3.125,
+     "tol": 0.01,
+     "unit": "million"
+    },
+    {
+     "label": "(c) How many kilograms of CO<sub>2</sub> does the made-up car release in a year? Round to the nearest kg.",
+     "answer": 1369,
+     "tol": 10,
+     "unit": "kg"
+    }
+   ],
+   "worked": "(a) 2.6 &divide; 1.49 = <b>1.74 million</b> (not 2.6 &times; 0.51). (b) 2.5 &divide; 0.80 = <b>3.125 million</b>. In one year, electric went from well behind to just ahead. (c) Mass: 600 L &times; 0.74 kg/L = 444 kg = 444,000 g. Moles of octane: 444,000 &divide; 114.22 = 3,887 mol. Moles of CO<sub>2</sub>: &times; 8 = 31,098 mol. Mass: &times; 44.01 g/mol = 1,368,600 g, about <b>1,369 kg</b>: three times the mass of the fuel."
+  },
+  "hides": "Hybrids, including plug-in hybrids, are counted separately, so \"petrol\" here means petrol-only cars, and diesel is a separate category. Registrations count new cars, not the cars already on the road, which change much more slowly. An electric car's full climate impact depends on how its electricity and battery are made. The $3.1 billion is Ember's estimate, in dollars, not a measured volume of oil.",
+  "evidence": "Moderate to strong: national registration data compiled by Ember, an independent energy think tank, read through a trade news site. Ember's tracker itself was not opened.",
+  "investigate": "Open <a href=\"https://ember-energy.org/\" target=\"_blank\" rel=\"noopener\">Ember</a> and find its EV sales data. Pick one EU country and compute the percent change in its battery-electric share over two years.",
+  "related": [
+   {
+    "href": "index.html#stoich",
+    "label": "Stoichiometry"
+   },
+   {
+    "href": "index.html#mole",
+    "label": "The mole"
+   }
+  ]
+ },
+ {
   "id": "us-storage-200-gwh-2026",
   "week": "2026-11-22",
   "date": "2026-11-17",
