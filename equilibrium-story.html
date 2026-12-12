@@ -1019,7 +1019,7 @@ TestYourself.mount({lab:'ChemLab',id:'equilibrium',title:'Raider ChemLab · The 
 <!-- Anonymous page-view count (GoatCounter, rjedtech.goatcounter.com): no cookies, no personal data, no form contents. -->
 <script>
 window.goatcounter={no_onload:true};
-(function(){var done=false,tries=0;function go(){if(done)return;var g=window.goatcounter;if(!g||typeof g.count!=='function'){if(tries++<40)setTimeout(go,250);return;}done=true;try{g.count({path:location.pathname+(/scrlybrkr/.test(location.search)?'?sd':'')});}catch(e){}}
+(function(){var done=false,tries=0;function go(){if(done)return;if(document.visibilityState==='hidden'){document.addEventListener('visibilitychange',go,{once:true});return;}var g=window.goatcounter;if(!g||typeof g.count!=='function'){if(tries++<40)setTimeout(go,250);return;}done=true;try{g.count({path:location.pathname+(/scrlybrkr/.test(location.search)?'?sd':'')});}catch(e){}}
 if(document.readyState==='complete')go();else window.addEventListener('load',go);})();
 </script>
 <script data-goatcounter="https://rjedtech.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
