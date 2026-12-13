@@ -8,6 +8,63 @@
    name agencies and programs, never parties; no em dashes. */
 window.RAIDER_NEWS = [
  {
+  "id": "who-wash-lives-saved-2026",
+  "week": "2026-12-13",
+  "date": "2026-12-09",
+  "title": "WHO: safer water, toilets and handwashing have saved 3.8 million lives since 2000",
+  "summary": "A new WHO report estimates that better drinking water, sanitation and hygiene saved 3.8 million lives from 2000 to 2023. One simple tool behind safe water is chemistry: a small, measured dose of chlorine.",
+  "numbers": [
+   "Safer drinking water, sanitation and hygiene have saved an estimated 3.8 million lives since 2000, including 285,000 in 2023 alone (<a href=\"https://www.kenyanews.go.ke/improved-water-and-sanitation-services-save-3-8-million-lives-globally/\" target=\"_blank\" rel=\"noopener\">Kenya News Agency, reporting the WHO report, Dec 9, 2026</a>; <a href=\"https://www.downtoearth.org.in/health/india-has-saved-25-million-lives-through-better-sanitation-but-remains-the-country-with-the-most-wash-related-deaths-who-report\" target=\"_blank\" rel=\"noopener\">Down To Earth, reporting the WHO report, Dec 9, 2026</a>).",
+   "Deaths linked to unsafe water, sanitation and hygiene nearly halved between 2000 and 2023; an estimated 1.2 million people still died from them in 2023 (<a href=\"https://www.kenyanews.go.ke/improved-water-and-sanitation-services-save-3-8-million-lives-globally/\" target=\"_blank\" rel=\"noopener\">Kenya News Agency, reporting the WHO report, Dec 9, 2026</a>).",
+   "Children under five account for one in three of these deaths, and about half of the deaths happen in fragile settings (<a href=\"https://www.kenyanews.go.ke/improved-water-and-sanitation-services-save-3-8-million-lives-globally/\" target=\"_blank\" rel=\"noopener\">Kenya News Agency, reporting the WHO report, Dec 9, 2026</a>).",
+   "Healthy years lost (DALYs) fell from 164.6 million in 2000 to 64.9 million in 2023 (<a href=\"https://www.downtoearth.org.in/health/india-has-saved-25-million-lives-through-better-sanitation-but-remains-the-country-with-the-most-wash-related-deaths-who-report\" target=\"_blank\" rel=\"noopener\">Down To Earth, reporting the WHO report, Dec 9, 2026</a>).",
+   "Diarrhoea caused 69 percent of the 2023 toll; acute respiratory infections 29.4 percent (<a href=\"https://www.downtoearth.org.in/health/india-has-saved-25-million-lives-through-better-sanitation-but-remains-the-country-with-the-most-wash-related-deaths-who-report\" target=\"_blank\" rel=\"noopener\">Down To Earth, reporting the WHO report, Dec 9, 2026</a>).",
+   "India's deaths fell from 894,054 in 2000 to 372,327 in 2023, and India accounts for 2.5 million of the lives saved (<a href=\"https://www.downtoearth.org.in/health/india-has-saved-25-million-lives-through-better-sanitation-but-remains-the-country-with-the-most-wash-related-deaths-who-report\" target=\"_blank\" rel=\"noopener\">Down To Earth, reporting the WHO report, Dec 9, 2026</a>).",
+   "The WHO report, <i>Burden of disease from unsafe drinking-water, sanitation and hygiene: levels and trends 2000 to 2023</i>, covers 183 countries; coverage dates its release to Dec 8 to 9, 2026 (<a href=\"https://www.kenyanews.go.ke/improved-water-and-sanitation-services-save-3-8-million-lives-globally/\" target=\"_blank\" rel=\"noopener\">Kenya News Agency, reporting the WHO report, Dec 9, 2026</a>)."
+  ],
+  "concept": {
+   "title": "Chlorinating water: ppm, molarity and dilution",
+   "html": "Chlorine bleach contains <b>sodium hypochlorite</b>, NaOCl. In water it forms hypochlorous acid, HOCl, which damages the proteins and membranes of bacteria and viruses. The dose is tiny, so it is given in <b>mg/L</b>, which for water is the same as <b>parts per million (ppm)</b>. To dose safely you need the concentration of your stock solution (g/L or mol/L), the volume of water, and the target concentration. The idea is the same as dilution, C<sub>1</sub>V<sub>1</sub> = C<sub>2</sub>V<sub>2</sub>: the mass of NaOCl you add equals the mass that ends up spread through the bucket. Too little leaves germs alive; too much tastes bad."
+  },
+  "hook": {
+   "prompt": "Teaching assumptions (not from the WHO report): a bleach solution holds 60 g of NaOCl per liter, and the target dose is 2.0 mg of NaOCl per liter of water. Molar mass of NaOCl: 22.99 + 16.00 + 35.45 = 74.44 g/mol.",
+   "parts": [
+    {
+     "label": "(a) What is the molarity of the bleach solution? Three decimals.",
+     "answer": 0.806,
+     "tol": 0.003,
+     "unit": "mol/L"
+    },
+    {
+     "label": "(b) How many mL of bleach are needed to dose a 20 L bucket at 2.0 mg/L? Two decimals.",
+     "answer": 0.67,
+     "tol": 0.01,
+     "unit": "mL"
+    },
+    {
+     "label": "(c) Express 2.0 mg/L of NaOCl as a molarity, in micromoles per liter. One decimal.",
+     "answer": 26.9,
+     "tol": 0.2,
+     "unit": "µmol/L"
+    }
+   ],
+   "worked": "(a) 60 g &divide; 74.44 g/mol = 0.806 mol in 1 L, so <b>0.806 M</b>. (b) Mass needed: 20 L &times; 2.0 mg/L = 40 mg = 0.040 g. Volume of bleach: 0.040 g &divide; 60 g/L = 0.000667 L = <b>0.67 mL</b>, about 13 drops. (c) 0.0020 g/L &divide; 74.44 g/mol = 2.69 &times; 10<sup>&minus;5</sup> mol/L = <b>26.9 &micro;mol/L</b>. A tiny amount of chemistry protects a whole bucket."
+  },
+  "hides": "\"Lives saved\" is a <b>modelled estimate</b>: it compares what happened with what would have happened if water and sanitation had stayed at 2000 levels. It cannot be counted directly. The estimate also leaves things out: diseases spread by mosquitoes breeding in stored water, infections in clinics without clean water, and chemical contamination such as arsenic, lead or PFAS are not included. WHO also says progress has slowed since 2015. The bleach strength and dose in the hook are teaching numbers; real household bleach varies and loses strength over time, so programs test the leftover chlorine in treated water.",
+  "evidence": "Strong source (an official WHO global estimate), but read through two news reports; the WHO report and its release page were not opened, and the exact release date (Dec 8 or 9) could not be confirmed.",
+  "investigate": "Explore the <a href=\"https://washdata.org\" target=\"_blank\" rel=\"noopener\">WHO/UNICEF JMP data (washdata.org)</a>. Pick a country and compare the share of people with safely managed drinking water in 2000 and in the latest year.",
+  "related": [
+   {
+    "href": "index.html#molarity",
+    "label": "Molarity: making and diluting solutions"
+   },
+   {
+    "href": "index.html#units",
+    "label": "Dimensional analysis and metric units"
+   }
+  ]
+ },
+ {
   "id": "eu-evs-outsell-petrol-12-months-2026",
   "week": "2026-12-06",
   "date": "2026-12-01",
