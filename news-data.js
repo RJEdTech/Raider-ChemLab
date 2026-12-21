@@ -8,6 +8,69 @@
    name agencies and programs, never parties; no em dashes. */
 window.RAIDER_NEWS = [
  {
+  "id": "ai-predicted-superconductor-2026",
+  "week": "2026-12-20",
+  "date": "2026-12-16",
+  "title": "An AI model predicted a new superconductor's temperature, and a lab measurement came within 0.05 degrees",
+  "summary": "A Cornell-built model screened about 185,000 known crystal structures and flagged more than 1,000 possible superconductors. Princeton chemists made one, PtPb<sub>3</sub>Bi, and measured its transition temperature at 2.98 K, close to the predicted 2.93 K. Three related compounds also turned out to be superconductors.",
+  "numbers": [
+   "Cornell researchers built GP-Tc, a statistical model trained on a century of published superconductivity measurements, and used it to screen about 185,000 inorganic crystal structures (<a href=\"https://news.cornell.edu/stories/2026/12/chemical-clue-leads-custom-ai-model-new-family-superconductors\" target=\"_blank\" rel=\"noopener\">Cornell Chronicle, Dec 16, 2026</a>; <a href=\"https://www.eurekalert.org/news-releases/1155648\" target=\"_blank\" rel=\"noopener\">EurekAlert, Dec 16, 2026</a>).",
+   "It flagged more than 1,000 candidates predicted to superconduct above 10 K that had no prior superconductivity report (<a href=\"https://news.cornell.edu/stories/2026/12/chemical-clue-leads-custom-ai-model-new-family-superconductors\" target=\"_blank\" rel=\"noopener\">Cornell Chronicle, Dec 16, 2026</a>).",
+   "Princeton chemists chose one candidate, PtPb<sub>3</sub>Bi, grew a crystal and measured it: predicted 2.93 K, measured 2.98 K (<a href=\"https://news.cornell.edu/stories/2026/12/chemical-clue-leads-custom-ai-model-new-family-superconductors\" target=\"_blank\" rel=\"noopener\">Cornell Chronicle, Dec 16, 2026</a>; <a href=\"https://interestingengineering.com/science/new-superconductor-family-predicted-transition-temperature\" target=\"_blank\" rel=\"noopener\">Interesting Engineering, Dec 17, 2026</a>).",
+   "Swapping platinum for gold, palladium or rhodium in the same structure gave three more superconductors, reported in <i>Chemistry of Materials</i> in August (<a href=\"https://news.cornell.edu/stories/2026/12/chemical-clue-leads-custom-ai-model-new-family-superconductors\" target=\"_blank\" rel=\"noopener\">Cornell Chronicle, Dec 16, 2026</a>).",
+   "Of 67 features, four predicted transition temperatures nearly as well as all of them; the strongest was the difference in electron affinity between neighboring atoms, along with their distance apart (<a href=\"https://news.cornell.edu/stories/2026/12/chemical-clue-leads-custom-ai-model-new-family-superconductors\" target=\"_blank\" rel=\"noopener\">Cornell Chronicle, Dec 16, 2026</a>).",
+   "The model is open to any lab through a public web interface. Paper: <a href=\"https://www.nature.com/articles/s41563-026-02819-9\" target=\"_blank\" rel=\"noopener\"><i>Nature Materials</i>, Dec 16, 2026, DOI 10.1038/s41563-026-02819-9</a> (not opened)."
+  ],
+  "concept": {
+   "title": "Electron affinity, and a chemistry clue to superconductors",
+   "html": "<b>Electron affinity</b> is the energy change when an atom gains an electron; it follows periodic trends, and neighboring atoms with different electron affinities pull electron density unevenly. The model found that the <b>difference in electron affinity between neighboring atoms</b>, together with how far apart they are, was the best single clue to a material's superconducting temperature. A superconductor carries current with <b>zero resistance</b> below its transition temperature, T<sub>c</sub>. The formula PtPb<sub>3</sub>Bi means one platinum, three lead and one bismuth atom per formula unit, so its molar mass and percent composition work like any other compound's."
+  },
+  "hook": {
+   "prompt": "Use molar masses Pt 195.08, Pb 207.2 and Bi 208.98 g/mol, and the reported temperatures.",
+   "parts": [
+    {
+     "label": "(a) Molar mass of PtPb<sub>3</sub>Bi, in g/mol. Two decimals.",
+     "answer": 1025.66,
+     "tol": 0.05,
+     "unit": "g/mol"
+    },
+    {
+     "label": "(b) Mass percent of lead in PtPb<sub>3</sub>Bi. One decimal.",
+     "answer": 60.6,
+     "tol": 0.1,
+     "unit": "%"
+    },
+    {
+     "label": "(c) Percent error of the prediction (2.93 K predicted, 2.98 K measured). Two decimals.",
+     "answer": 1.68,
+     "tol": 0.02,
+     "unit": "%"
+    },
+    {
+     "label": "(d) The measured T<sub>c</sub> of 2.98 K in degrees Celsius. Two decimals.",
+     "answer": -270.17,
+     "tol": 0.01,
+     "unit": "°C",
+     "signHint": "Kelvin to Celsius subtracts 273.15, so a temperature this cold is far below zero."
+    }
+   ],
+   "worked": "(a) 195.08 + 3(207.2) + 208.98 = 195.08 + 621.6 + 208.98 = <b>1025.66 g/mol</b>. (b) 621.6 &divide; 1025.66 = <b>60.6%</b> lead. (c) |2.93 &minus; 2.98| &divide; 2.98 &times; 100 = <b>1.68%</b>. (d) 2.98 &minus; 273.15 = <b>&minus;270.17 &deg;C</b>."
+  },
+  "hides": "Only one of the more than 1,000 candidates was tested in these reports; the rest are predictions. 2.98 K is less than 3 degrees above absolute zero, so this is not a room-temperature superconductor and needs extreme cooling. \"First quantitative agreement\" is the university's own claim. One close hit does not tell us how often the model is wrong.",
+  "evidence": "Moderate to strong for the single result: peer-reviewed in <i>Nature Materials</i> with an experimental measurement, read through the university release and a science news site; the paper was not opened. The Tc values of the three related compounds were not given in the sources read.",
+  "investigate": "Use a periodic table with electron affinity values. Compare Pt, Pb, Bi, Au, Pd and Rh. Which neighbor pairs in the swapped compounds have the largest difference?",
+  "related": [
+   {
+    "href": "index.html#percentcomp",
+    "label": "Percent composition and empirical formulas"
+   },
+   {
+    "href": "index.html#trends",
+    "label": "Periodic trends: size, ionization energy and electronegativity"
+   }
+  ]
+ },
+ {
   "id": "who-wash-lives-saved-2026",
   "week": "2026-12-13",
   "date": "2026-12-09",
