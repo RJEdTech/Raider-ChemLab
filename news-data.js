@@ -8,6 +8,67 @@
    name agencies and programs, never parties; no em dashes. */
 window.RAIDER_NEWS = [
  {
+  "id": "global-fire-emissions-record-low-2026",
+  "week": "2026-12-27",
+  "date": "2026-12-16",
+  "title": "The world's wildfires released the least carbon in 24 years of satellite records",
+  "summary": "Europe's Copernicus Atmosphere Monitoring Service estimates that fires worldwide released about 1,320 million tonnes of carbon in 2026, the lowest in its dataset, even though Indonesia, Spain and France had bad fire years.",
+  "numbers": [
+   "Up to Dec 12, 2026, wildfires released an estimated 1,320 megatonnes of carbon, versus about 1,400 megatonnes over the same period in 2025: the lowest in the 24-year CAMS fire dataset (<a href=\"https://ecmwf.int/en/about/media-centre/news/2026/global-wildfires-2026\" target=\"_blank\" rel=\"noopener\">ECMWF / Copernicus CAMS, Dec 16, 2026</a>).",
+   "Less seasonal fire activity in Africa helped bring the global total down (<a href=\"https://ecmwf.int/en/about/media-centre/news/2026/global-wildfires-2026\" target=\"_blank\" rel=\"noopener\">ECMWF / Copernicus CAMS, Dec 16, 2026</a>). In the first half of 2026, Africa released 154 Mt and Asia 113 Mt of carbon, out of just under 400 Mt worldwide (<a href=\"https://atmosphere.copernicus.eu/copernicus-global-biomass-burning-emissions-2026-their-lowest-level-2003\" target=\"_blank\" rel=\"noopener\">Copernicus CAMS, July 6, 2026</a>).",
+   "Indonesia released 125 Mt of carbon from fires through September, its third-highest year, behind the El Niño years 2015 and 2006 (<a href=\"https://ecmwf.int/en/about/media-centre/news/2026/global-wildfires-2026\" target=\"_blank\" rel=\"noopener\">ECMWF / Copernicus CAMS, Dec 16, 2026</a>).",
+   "Spain: 3.5 Mt, its second-highest; France: about 1.20 Mt, its third-highest (behind 2022 at 1.27 and 2003 at 1.37) (<a href=\"https://ecmwf.int/en/about/media-centre/news/2026/global-wildfires-2026\" target=\"_blank\" rel=\"noopener\">ECMWF / Copernicus CAMS, Dec 16, 2026</a>).",
+   "The estimates come from satellite measurements of fire radiative power fed into CAMS's Global Fire Assimilation System (GFAS) (<a href=\"https://ecmwf.int/en/about/media-centre/news/2026/global-wildfires-2026\" target=\"_blank\" rel=\"noopener\">ECMWF / Copernicus CAMS, Dec 16, 2026</a>; <a href=\"https://atmosphere.copernicus.eu/copernicus-global-biomass-burning-emissions-2026-their-lowest-level-2003\" target=\"_blank\" rel=\"noopener\">Copernicus CAMS, July 6, 2026</a>)."
+  ],
+  "concept": {
+   "title": "Tonnes of carbon versus tonnes of CO<sub>2</sub>",
+   "html": "Burning plant matter is combustion: carbon in cellulose and other compounds reacts with oxygen. Every carbon atom that burns completely leaves as one CO<sub>2</sub> molecule: C + O<sub>2</sub> &rarr; CO<sub>2</sub>. Because each CO<sub>2</sub> also carries two oxygen atoms, the CO<sub>2</sub> weighs more than the carbon: 44.01 g/mol &divide; 12.01 g/mol = <b>3.664</b> times as much. Scientists often report fires in <b>tonnes of carbon</b>; news stories about climate usually use <b>tonnes of CO<sub>2</sub></b>. Always check which one a number means. (Real fires also release CO, methane and soot, so not all carbon becomes CO<sub>2</sub>.)"
+  },
+  "hook": {
+   "prompt": "Use C = 12.01 g/mol and CO<sub>2</sub> = 44.01 g/mol. 1 megatonne (Mt) = 10<sup>12</sup> g.",
+   "parts": [
+    {
+     "label": "(a) If all 1,320 Mt of carbon became CO<sub>2</sub>, how many Mt of CO<sub>2</sub> is that? Round to the nearest whole number.",
+     "answer": 4837,
+     "tol": 2,
+     "unit": "Mt CO2"
+    },
+    {
+     "label": "(b) Percent drop from about 1,400 Mt (2025) to 1,320 Mt. Two decimals.",
+     "answer": 5.71,
+     "tol": 0.02,
+     "unit": "%"
+    },
+    {
+     "label": "(c) Moles of carbon in 1,320 Mt, in units of 10<sup>14</sup> mol. Two decimals.",
+     "answer": 1.1,
+     "tol": 0.01,
+     "unit": "x 10^14 mol"
+    },
+    {
+     "label": "(d) What percent of the global total came from Indonesia's 125 Mt? Two decimals.",
+     "answer": 9.47,
+     "tol": 0.02,
+     "unit": "%"
+    }
+   ],
+   "worked": "(a) 1,320 &times; 44.01 &divide; 12.01 = <b>4,837 Mt CO<sub>2</sub></b>, about 4.8 billion tonnes. (b) 80 &divide; 1,400 = <b>5.71%</b>. (c) 1,320 &times; 10<sup>12</sup> g &divide; 12.01 g/mol = 1.099 &times; 10<sup>14</sup> = <b>1.10 &times; 10<sup>14</sup> mol</b>. (d) 125 &divide; 1,320 = <b>9.47%</b>, from one country, even though Indonesia's figure only runs through September."
+  },
+  "hides": "A record-low global total can hide record-bad fire years in particular places (Indonesia, Spain, France, northwest Ontario), where smoke harmed real people. Less burning in African savannas can come from weather, farming changes and land use, not only better fire management. These are satellite estimates, and the 2025 comparison is \"around\" 1,400 Mt. CAMS expects El Niño to raise fire emissions in some regions in 2027.",
+  "evidence": "Moderate to strong: an estimate from the EU's official atmosphere monitoring service, read on ECMWF's and Copernicus's own pages. It is a model built on satellite data, not a direct measurement of every fire, and the year-end figure stops at Dec 12.",
+  "investigate": "Explore the <a href=\"https://atmosphere.copernicus.eu/global-fire-monitoring\" target=\"_blank\" rel=\"noopener\">CAMS global fire monitoring page</a>. Pick one country and compare its 2026 fire emissions with an earlier year. Convert both to tonnes of CO<sub>2</sub>.",
+  "related": [
+   {
+    "href": "index.html#stoich",
+    "label": "Stoichiometry: limiting reactant, excess and yield"
+   },
+   {
+    "href": "index.html#mole",
+    "label": "The mole"
+   }
+  ]
+ },
+ {
   "id": "ai-predicted-superconductor-2026",
   "week": "2026-12-20",
   "date": "2026-12-16",
