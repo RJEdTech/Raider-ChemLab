@@ -883,6 +883,5 @@ function species(p,V){const c=cfg(p),rg=region(p,V,c);
   if(p.type==='co3'){const e1=c.VeList[0];return V<e1-0.03?'CO₃²⁻ + HCO₃⁻ (buffer)':rg==='eq1'?'HCO₃⁻, Na⁺':rg==='eq'?'H₂CO₃, Na⁺':rg==='after'?'H₂CO₃, H₃O⁺':'HCO₃⁻ + H₂CO₃ (buffer)';}
   return rg==='start'?'NH₃ (mostly intact)':rg==='after'?'NH₄⁺, H₃O⁺, '+c.T.ionF:rg==='eq'?'NH₄⁺, '+c.T.ionF:'NH₃ + NH₄⁺ (buffer)';}
 TIT.onLevel=syncMode;
-delete TIT.game; /* the Hit the endpoint game is held back until it is approved for students */
 BioLab.register(TIT);
 })();
